@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Erika Sohn – Resume</title>
+<meta name="claude:search" content="A one-page resume shown as a web page, laid out like a printed letter-size LaTeX CV in a classic Times serif. Sections cover education, technical skills, research and professional experience, academic projects, and interests. Readers scroll through it like a CV or curriculum vitae and can print it to PDF.">
+<style>
+  :root {
+    --page-bg: #e9e9e6;
+    --paper: #ffffff;
+    --ink: #000000;
+    --muted: #222222;
+    --rule: #000000;
+    --link: #000000;
+    --shadow: 0 1px 3px rgba(0,0,0,.18);
+    color-scheme: light;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --page-bg: #1b1c1e;
+      --paper: #26272a;
+      --ink: #ececea;
+      --muted: #d6d6d3;
+      --rule: #ececea;
+      --link: #ececea;
+      --shadow: none;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --page-bg: #1b1c1e;
+    --paper: #26272a;
+    --ink: #ececea;
+    --muted: #d6d6d3;
+    --rule: #ececea;
+    --link: #ececea;
+    --shadow: none;
+    color-scheme: dark;
+  }
+  *, *::before, *::after { box-sizing: inherit; }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  body {
+    margin: 0;
+    background: var(--page-bg);
+    color: var(--ink);
+    font-family: "TeX Gyre Termes", "Times New Roman", Times, "Nimbus Roman", "Liberation Serif", serif;
+    font-size: 15px;
+    line-height: 1.3;
+    -webkit-text-size-adjust: 100%;
+  }
+  .paper {
+    background: var(--paper);
+    max-width: 8.5in;
+    margin: 24px auto;
+    padding: 0.45in 0.6in;
+    box-shadow: var(--shadow);
+  }
+  a { color: var(--link); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  header { text-align: center; margin-bottom: 4px; }
+  h1 { font-size: 1.75em; font-weight: 700; margin: 0 0 2px; }
+  .contact { margin: 0; }
+  .contact .sep { padding: 0 .3em; }
+  h2 {
+    font-size: 1em;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 12px 0 5px;
+    padding-bottom: 1px;
+    border-bottom: 0.75px solid var(--rule);
+  }
+  .entry { margin-bottom: 7px; }
+  .row { display: flex; justify-content: space-between; gap: 16px; }
+  .row > :last-child { text-align: right; white-space: nowrap; font-style: italic; }
+  .org { font-weight: 700; }
+  .role { font-style: italic; }
+  ul { margin: 1px 0 0; padding-left: 0.4in; }
+  li { margin: 0; }
+  .gh { text-decoration: underline; }
+  .skills p, .interests p { margin: 0; }
+  @media (max-width: 640px) {
+    body { font-size: 14px; }
+    .paper { margin: 0; padding: 20px 16px; box-shadow: none; }
+    .row { flex-wrap: wrap; gap: 0 12px; }
+    .row > :last-child { white-space: normal; }
+    ul { padding-left: 1.2em; }
+    .contact .item { display: inline-block; }
+  }
+  @media print {
+    @page { size: letter; margin: 0; }
+    body { background: #fff; color: #000; font-size: 11pt; }
+    .paper { margin: 0; box-shadow: none; background: #fff; }
+    :root { --ink:#000; --muted:#222; --rule:#000; --link:#000; }
+  }
+</style>
+</head>
+<body>
+<main class="paper">
+
+  <header>
+    <h1>Erika Sohn</h1>
+    <p class="contact">
+      <span class="item">+1 (213) 662-3809</span><span class="sep">|</span><a class="item" href="mailto:sohn.e@northeastern.edu">sohn.e@northeastern.edu</a><span class="sep">|</span><a class="item" href="https://linkedin.com/in/erikasohn" target="_blank" rel="noopener">linkedin.com/in/erikasohn</a><span class="sep">|</span><a class="item" href="https://github.com/sohnerika" target="_blank" rel="noopener">github.com/sohnerika</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="row"><span class="org">Northeastern University, D’Amore McKim School of Business</span><span>Dec 2027</span></div>
+      <div class="row"><span class="role">Bachelor of Science in Data Science &amp; Business Administration, Concentration in Finance</span><span>Boston, MA</span></div>
+      <ul>
+        <li><b>GPA:</b> Major: 3.94 / 4.00 | Cumulative: 3.63 / 4.00</li>
+        <li><b>Relevant Coursework:</b> Deep Learning, Machine Learning, Discrete Mathematics, Large-Scale Databases, Financial Derivatives, Risk Management, Merger Arbitrage, Financial Modeling, Investments, Accounting</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="skills">
+    <h2>Technical Skills</h2>
+    <p><b>Machine Learning:</b> Transformer Fine-Tuning (BERT), CNNs, NLP, Bayesian Inference, Ridge Regression, PCA</p>
+    <p><b>Libraries:</b> PyTorch, pandas, scikit-learn, SciPy, Matplotlib</p>
+    <p><b>Tools:</b> Python, SQL, Git, Excel (Advanced), Bloomberg</p>
+  </section>
+
+  <section>
+    <h2>Leadership &amp; Professional Experience</h2>
+    <div class="entry">
+      <div class="row"><span class="org">Northeastern University - Khoury College of Computer Sciences</span><span>Boston, MA</span></div>
+      <div class="row"><span class="role">Machine Learning Researcher</span><span>Sep 2026 - Present</span></div>
+      <ul>
+        <li>Fine-tuning BERT-family transformer models in PyTorch to detect caregiver burden in 179K+ Reddit posts on neurodegenerative disease</li>
+        <li>Built the data pipeline and labeling scheme for the corpus, and own model training end to end</li>
+        <li>One of four undergraduates selected to co-author a research paper for submission to ICWSM ’27</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><span class="org">Morgan Stanley</span><span>New York, NY</span></div>
+      <div class="row"><span class="role">Incoming Institutional Equities Sales Co-op</span><span>Jan 2027 - Jun 2027</span></div>
+    </div>
+    <div class="entry">
+      <div class="row"><span class="org">State Street</span><span>Boston, MA</span></div>
+      <div class="row"><span class="role">Fund Finance &amp; Alternative Lending Co-op</span><span>Jan 2026 - Jun 2026</span></div>
+      <ul>
+        <li>Proposed automation improvements to Global Credit Finance senior leadership and collaborated with the data team to develop Python pipelines, reducing quarterly exposure reporting time by 30-40%</li>
+        <li>Conducted due diligence on GP/LP credit quality across $24B+ in fund finance facilities, building Excel models to stress-test Borrowing Base capacity and calculate weighted-average risk ratings and LTV cushion to support VP-level pricing decisions</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><span class="org">Global Markets Association</span><span>Boston, MA</span></div>
+      <div class="row"><span class="role">Head of Research</span><span>Jan 2026 - Present</span></div>
+      <ul>
+        <li>Lead a 28-member research division producing monthly sector reports on APAC and EMEA markets, synthesizing macroeconomic, interest rate, and policy trends into forward-looking market insights</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Academic Projects</h2>
+    <div class="entry">
+      <div class="row"><span><b>Brain Scan Decoding with CNNs</b> | Python, CNN, Bayes | <a class="gh" href="https://github.com/sohnerika" target="_blank" rel="noopener">GitHub</a></span><span>Nov 2026 - Dec 2026</span></div>
+      <ul>
+        <li>Built a Bayesian fMRI decoder identifying viewed images at 16% top-1 among 983 candidates (160× chance)</li>
+        <li>Modeled correlated voxel noise via shrinkage covariance, raising accuracy 3.5× over independent voxels</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><span><b>Corporate Disclosure Sentiment</b> | Python, NLP | <a class="gh" href="https://github.com/sohnerika" target="_blank" rel="noopener">GitHub</a></span><span>Mar 2025</span></div>
+      <ul>
+        <li>Developed a Python NLP pipeline analyzing 1.2M+ words across 10-Ks, earnings calls, and ESG reports for 8 technology firms to quantify sentiment divergence between regulatory and investor-facing disclosures</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><span><b>Amazon-Globalstar Merger Arbitrage</b> | Python | <a class="gh" href="https://github.com/sohnerika" target="_blank" rel="noopener">GitHub</a></span><span>Jun 2026</span></div>
+      <ul>
+        <li>Modeled GSAT/AMZN merger arb, tracking spread, carry, and implied P(fail) through FCC approval</li>
+        <li>Showed 99% VaR understated deal-break loss by 5.5×; deal-ratio AMZN hedge raised daily vol 30%</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="interests">
+    <h2>Interests</h2>
+    <p>Sailing, Intramural Tennis, Modern Art, Film Photography, Neuroscience, House Music, NYT Crosswords</p>
+  </section>
+
+</main>
+</body>
+</html>
